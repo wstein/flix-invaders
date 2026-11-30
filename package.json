@@ -6,6 +6,6 @@
   },
   "devDependencies": {
     "prettier": "3.10.1",
-    "prettier-plugin-flix": "0.2.1"
+    "prettier-plugin-flix": "0.3.0"
   }
 }
