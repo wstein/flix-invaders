@@ -35,12 +35,12 @@ from the project root: `main` resolves `assets/` relative to the caller.
 - `bin/bench` — measure the demo bot over ten seeds; **run this before and after any change to
   `src/Invaders/Demo.flix` or to a tuning constant in `Rules`**
 
-Run the unfiltered metrics report after tests and before every commit. The pinned Metrics
-0.7.0 supports the pinned Flix 0.81.0 compiler. The committed `metric.json` is historical;
-do not regenerate it as part of an unrelated change. Use `--file "src/**"` (optionally with
-`--rule` or `--severity`) to inspect a scoped set of rendered findings without changing policy.
-Fix genuine findings or document why they are intentional; do not mechanically optimise
-rankings or contextual handler/effect facts, which are measurements rather than policy.
+Run the unfiltered metrics report after tests and before every commit. Metrics 0.7.0 supports
+the pinned Flix 0.81.0 compiler. The committed `metric.json` is historical and is not regenerated.
+Use `--file "src/**"`
+(optionally with `--rule` or `--severity`) to inspect a scoped set of rendered findings without
+changing policy. Fix genuine findings or document why they are intentional; do not mechanically
+optimise rankings or contextual handler/effect facts, which are measurements rather than policy.
 The plugin version and digest are pinned in
 `.flixw/lock.toml`. If it is not installed locally, `./flixw metrics` prints the pinned install
 command.
