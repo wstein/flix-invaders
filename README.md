@@ -67,7 +67,7 @@ run:
 
 Formatting is done by Prettier with the Flix plugin
 ([`prettier-plugin-flix`](https://github.com/wstein/prettier-plugin-flix), `printWidth` 100) and
-checked by the separate Format workflow. The formatter is configured for Flix 0.80.0, matching
+checked by the separate Format workflow. The formatter is configured for Flix 0.81.0, matching
 the compiler lock. It needs Node.js 22:
 
 ```sh
@@ -79,11 +79,9 @@ npm run format:check   # or ./flixw task fmt-check
 The tasks come from [`.flixw/tasks.toml`](.flixw/tasks.toml). They are not called `format`:
 `./flixw format` is the Flix compiler's own formatter, which this project does not use.
 
-Metrics 0.6.0 lists Flix up to 0.77.0 and does not support the pinned 0.80.0 compiler:
-`./flixw metrics` prints `the pinned compiler has no supported engine API` and exits 2 without
-a report (see the [plugin's supported compilers](https://github.com/wstein/flixw-metrics#supported-compilers)).
-Until a plugin release lists 0.80.0, say in the commit or pull request that no report could be
-produced; an empty run is not a clean result.
+The pinned Metrics 0.7.0 plugin supports the Flix 0.81.0 compiler. The committed
+`metric.json` is historical; run the report above for the current project state.
+See the [plugin's supported compilers](https://github.com/wstein/flixw-metrics#supported-compilers).
 
 The metrics report is a review aid, not a score to optimise. Fix real findings or explain why a
 contextual one is intentional. Keep commits focused and use Conventional Commit subjects such

@@ -1,5 +1,5 @@
 {
   "plugins": ["prettier-plugin-flix"],
   "printWidth": 100,
-  "flixVersion": "0.80.0"
+  "flixVersion": "0.81.0"
 }

@@ -4,17 +4,17 @@ wrapperVersion = "0.34.9"
 
 [compiler]
 repo    = "flix/flix"
-version = "0.80.0"
-url     = "https://github.com/flix/flix/releases/download/v0.80.0/flix.jar"
-sha256  = "0e9dec1e93071ada5eaba2e187499f0880b574e7e4ef62937d6f31c661c1fda0"
-reported_version = "0.80.0"
+version = "0.81.0"
+url     = "https://github.com/flix/flix/releases/download/v0.81.0/flix.jar"
+sha256  = "8adc20d60e2a6227aa167782448032eb17a87b5591af7a40c18f3289732c9b74"
+reported_version = "0.81.0"
 
 [java]
 version = "21"
 
 [plugins.flixw-metrics]
-version = "0.6.0"
-sha256  = "ca608b6d6765280a0dd799224ba8a1c0a4fb5bdc7f13b91928133229fc5c385a"
-source  = "https://github.com/wstein/flixw-metrics/releases/download/v0.6.0/plugin.jar"
+version = "0.7.0"
+sha256  = "4a2b8c58799e17d5aaef5dea5ca074010f61ff7bf82ef40a2e2bcdb42174b734"
+source  = "https://github.com/wstein/flixw-metrics/releases/download/v0.7.0/plugin.jar"
 description = "code metrics, counted by the compiler not by reading text"
 command = "metrics"
