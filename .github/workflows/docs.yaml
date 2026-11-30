@@ -43,7 +43,7 @@ jobs:
       - name: Generate
         run: ./flixw doc
 
-      # Flix 0.80 generates the project site and linked source pages in build/doc.
+      # Flix 0.81 generates the project site and linked source pages in build/doc.
       # Publish the tree together to preserve the compiler-generated links.
       - name: Verify the generated documentation
         run: |

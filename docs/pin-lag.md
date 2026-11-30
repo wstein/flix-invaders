@@ -18,7 +18,8 @@ compiler — and the one that decides the experiment is **what broke**.
 When a Flix release appears:
 
 ```console
-./flixw pin <version>     # rewrites [package].flix and the lock, re-verifies the digest
+./flixw pin <version>     # rewrites the lock and re-verifies the digest
+# If raising the package floor, also update flix.toml and the formatter grammar version.
 ./flixw check
 ./flixw test
 ```
