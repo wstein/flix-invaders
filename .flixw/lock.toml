@@ -18,3 +18,9 @@ sha256  = "4a2b8c58799e17d5aaef5dea5ca074010f61ff7bf82ef40a2e2bcdb42174b734"
 source  = "https://github.com/wstein/flixw-metrics/releases/download/v0.7.0/plugin.jar"
 description = "code metrics, counted by the compiler not by reading text"
 command = "metrics"
+
+[plugins.flixw-mutate]
+version = "0.1.0"
+sha256  = "3a5484fe284b60db64f2b27fa5fb33776fce229813151a28c2d9f61f6250beff"
+source  = "https://github.com/wstein/flixw-mutate/releases/download/v0.1.0/plugin.jar"
+command = "mutate"
