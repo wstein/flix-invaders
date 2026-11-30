@@ -67,7 +67,8 @@ run:
 
 Formatting is done by Prettier with the Flix plugin
 ([`prettier-plugin-flix`](https://github.com/wstein/prettier-plugin-flix), `printWidth` 100) and
-checked by the separate Format workflow. It needs Node.js 22:
+checked by the separate Format workflow. The formatter is configured for Flix 0.80.0, matching
+the compiler lock. It needs Node.js 22:
 
 ```sh
 npm ci
