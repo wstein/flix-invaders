@@ -37,6 +37,7 @@ deferral is the expensive case this log exists to measure.
 |---|---|---|---|---|
 | 0.75.1 | 2026-07-09 | 2026-08-06 | — | The project's first pin. It did not exist when 0.75.1 shipped, so this is a start date, not a lag. |
 | 0.75.2 | 2026-08-07 | 2026-08-07 | **0 days** | Nothing. Adopted on release day, by hand, before the wrapper existed — this is the pre-wrapper baseline the experiment has to beat, or at least not lose to. `./flixw` took over the same pin on 2026-08-11 and re-verified it against `a2697d87…`; 441 tests green, no source change. |
+| 0.81.0 | 2026-11-29 | Pending | Pending | Source check and 501 tests pass without Flix source changes; migration is pending in [#12](https://github.com/wstein/flix-invaders/pull/12). |
 
 ## Notes
 
